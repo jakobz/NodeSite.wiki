@@ -2,8 +2,8 @@ Welcome to the NodeSite wiki!
 
 ** Button 
 
-[ ] Documentation
-[ ] Examples
-[ ] UUI3 props explorer
-[ ] UUI4 props explorer
+- [ ] Documentation
+- [ ] Examples
+- [ ] UUI3 props explorer
+- [ ] UUI4 props explorer
 
