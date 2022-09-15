@@ -2,8 +2,8 @@ Welcome to the NodeSite wiki!
 
 * TODO Organize party [2/4]
 
-- [ ] Documentation
+- [x] Documentation
 - [ ] Examples
-- [ ] UUI3 props explorer
+- [x] UUI3 props explorer
 - [ ] UUI4 props explorer
 
