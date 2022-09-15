@@ -1,6 +1,6 @@
 Welcome to the NodeSite wiki!
 
-** Button 
+* TODO Organize party [2/4]
 
 - [ ] Documentation
 - [ ] Examples
